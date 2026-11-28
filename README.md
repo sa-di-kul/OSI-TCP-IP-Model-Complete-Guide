@@ -92,6 +92,19 @@
 
 ---
 
+
+
+
+### 📊 Visual Flow: Data Encapsulation
+
+![TCP/IP Data Encapsulation Flow](./tcp-ip-data-encapsulation-flow.png)
+
+### ✉️ Simplified Concept: How a Web Request is Wrapped
+
+![Simplified Web Request Encapsulation](./web-request-encapsulation-simple.png)
+
+
+
 ## 🚀 ৪. বাস্তব উদাহরণ: ব্রাউজারে ওয়েবসাইট লোড হওয়ার পুরো যাত্রা
 
 ধরুন, আপনি আপনার কম্পিউটার (`192.168.1.10`) থেকে ব্রাউজারে **`https://example.com`** লিখে এন্টার চাপলেন। ডেটাটি আপনার পিসি থেকে বের হয়ে সার্ভারে (`93.184.216.34`) পৌঁছাতে কীভাবে **Encapsulation** প্রক্রিয়ায় ধাপে ধাপে হেডার যুক্ত হয় তা নিচে দেখুন:
