@@ -63,7 +63,7 @@
 
 ## 🔄 ৩. OSI বনাম TCP/IP মডেলের ভিজ্যুয়াল তুলনা
 
-osi-vs-tcpip-model-mapping.png
+![OSI vs TCP/IP Model Comparison](./osi-vs-tcpip-model-mapping.png)
 
 ### ⚖️ মূল পার্থক্যসমূহ
 
